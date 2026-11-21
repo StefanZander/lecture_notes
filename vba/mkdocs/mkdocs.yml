@@ -9,14 +9,14 @@ nav:
       - "Reflexionen": "testimonials.md"
 
   - Themen:
-      - "1: Das Bachelormodul": "x_bachelormodul.md"
-      - "2: Wissenschaftliches Arbeiten": "2_user_research.md"
-      - "3: Die Themenfindung": ""
-      - "4: Dos & Don'ts": ""
-      - "5: Das Kolloquium": ""
-      - "6: Das eigene BA-Projekt": ""
-      - "7: Fallstudien": ""
-      - "8: Häufige Fehler": "x_typische_fehler.md"
+      - "Das Bachelormodul": "x_bachelormodul.md"
+      - "Wissenschaftliches Arbeiten": "2_user_research.md"
+      - "Die Themenfindung": ""
+      - "Dos & Don'ts": ""
+      - "Das Kolloquium": ""
+      - "Das eigene BA-Projekt": ""
+      - "Fallstudien": ""
+      - "Häufige Fehler": "x_typische_fehler.md"
 
   - Case Studies:
       - "TBA": ""
@@ -39,13 +39,13 @@ theme:
   palette:
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
-      primary: red
-      accent: light green
+      primary: custom
+      accent: custom
       toggle:
         icon: material/brightness-4
         name: Switch to light mode
     - media: "(prefers-color-scheme: light)"
-      scheme: default
+      scheme: light
       primary: light blue
       accent: deep orange
       toggle:

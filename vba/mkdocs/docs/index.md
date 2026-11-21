@@ -4,15 +4,15 @@
 
 :simple-discord: **Discord-Channel**: TBA
 
-Auf den folgenden Seiten finden Sie Informationen zu **Organisation** und **Ablauf** des Vorbereitungsseminars zur Bachelorarbeit bei mir, :teacher_tone1: Prof. Dr. Stefan Zander, sowie die entsprechenden :octicons-book-16: **Lehrmaterialien**. 
+Auf den folgenden Seiten finden Sie Informationen zu [:material-list-box: **Organisation**](0_organisation.md) und [:material-stairs-up: **Ablauf**](01_semesterplan.md) des Vorbereitungsseminars zur Bachelorarbeit bei mir, [:teacher_tone1: Prof. Dr. Stefan Zander](https://stefanzander.github.io/), sowie die entsprechenden [:octicons-book-16: **Lehrmaterialien**](https://lernen.h-da.de/course/view.php?id=6893). 
 
 
 
-## :material-calendar-month: Allgmeine Informationen
+## :material-calendar-month: Allgemeine Informationen
 
 * :fontawesome-solid-university: [Organisation der Veranstaltung](0_organisation.md)
 * :material-calendar-month: [Semesterplan](01_semesterplan.md)
-* :simple-moodle: [Link zum Moodle-Kurs der Veranstaltung](https://lernen.h-da.de/course/view.php?id=6802)
+* :simple-moodle: [Link zum Moodle-Kurs der Veranstaltung](https://lernen.h-da.de/course/view.php?id=6893)
 * :material-star-shooting: [Evaluation früherer Veranstaltungen](testimonials.md)
 
 
@@ -26,9 +26,14 @@ Auf den folgenden Seiten finden Sie Informationen zu **Organisation** und **Abla
 * :material-human-male-board-poll: [Kapitel x: Typische Fehler beim Schreiben einer Abschlussarbeit](x_typische_fehler.md)
 * :material-human-male-board-poll: [Kapitel x: Das eigene Abschlussarbeitsprojekt]()
 * :material-human-male-board-poll: [Kapitel x: Häufige Fehler in Abschlussarbeiten](x_mistakes.md)
+* :material-human-male-board-poll: [Kapitel x: Die Literaturstudie](x_literaturstudie.md)
+* :material-human-male-board-poll: [Kapitel x: Die Literaturstudie](x_literaturstudie_ba.md)
+
+## :material-tools: Werkzeuge
+* :material-keyboard: [Nützliche Prompts für das wissenschaftliche Arbeiten](metaprompts_2026.md)
 
 
-## Interaktive-Apps
+## :fontawesome-solid-person-dots-from-line: Interaktive-Apps
 
 <!--
 * [Die 10 häufigsten Fehler beim Schreiben einer Bachelorarbeit](./apps/einzeln/katalog.html) -->
