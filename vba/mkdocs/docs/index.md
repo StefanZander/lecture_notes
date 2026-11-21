@@ -4,7 +4,7 @@
 
 :simple-discord: **Discord-Channel**: TBA
 
-Auf den folgenden Seiten finden Sie Informationen zu [:material-list-box: **Organisation**](0_organisation.md) und [:material-stairs-up: **Ablauf**](01_semesterplan.md) des Vorbereitungsseminars zur Bachelorarbeit bei mir, [:teacher_tone1: Prof. Dr. Stefan Zander](https://stefanzander.github.io/), sowie die entsprechenden [:octicons-book-16: **Lehrmaterialien**](https://lernen.h-da.de/course/view.php?id=6893). 
+Auf den folgenden Seiten finden Sie Informationen zu [:material-list-box: **Organisation**](0_organisation.md) und [:material-stairs-up: **Ablauf**](01_semesterplan.md) des Vorbereitungsseminars für die Bachelorarbeit bei mir – [:teacher_tone1: Prof. Dr. Stefan Zander](https://stefanzander.github.io/) – sowie die dazu gehörigen [:octicons-book-16: **Lehrmaterialien**](https://lernen.h-da.de/course/view.php?id=6893). 
 
 
 
