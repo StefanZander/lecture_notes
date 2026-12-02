@@ -22,7 +22,7 @@ Fall 2: :material-account-cancel: Sie haben noch *keine/n* Betreuer:in
    
       1. Sie füllen das [:material-account-supervisor-outline:  Formular zur Anmeldung bei einem Betreuungstadem](https://www.fbi.h-da.de/fileadmin/user_upload/fachbereich-informatik/Main_Menu/Studieren/Studium/Spezifisches/B.Sc._Informatik/Praxisprojekt/Formular_AZT_Antrag_aufZuweisung_Tandem.pdf) aus und senden es an die im Formular angegebene Emailadresse (idR. ist das der BA-Studiengangskoordinator). Dieser weißt sie dem aktuellen Betreuungstandem zu. 
       2. Eine der betreuenden Personen aus dem Tadem wird sich anschließend per Email mit ihnen in Verbindung setzen und sie über die Zuweisung informieren.
-      3. An diese Person senden sie dann aus ausgefüllte [:material-form-select: Anmeldeformular](https://www.fbi.h-da.de/fileadmin/user_upload/fachbereich-informatik/Main_Menu/Studieren/Studium/Spezifisches/B.Sc._Informatik/Praxisprojekt/2026-03_Anmeldung_03_Praxisphase.pdf) und besprechen alles weitere mit ihr.
+      3. An diese Person senden sie dann das ausgefüllte [:material-form-select: Anmeldeformular](https://www.fbi.h-da.de/fileadmin/user_upload/fachbereich-informatik/Main_Menu/Studieren/Studium/Spezifisches/B.Sc._Informatik/Praxisprojekt/2026-03_Anmeldung_03_Praxisphase.pdf) und besprechen alles weitere mit ihr.
 
 !!! warning "Belegvoraussetzungen beachten"
     Bitte stellen sie vor der Anmeldung zur Praxisphase sicher, dass sie alle notwendigen Belegvoraussetzungen erfüllt haben. Fragen sie im Zweifel vorab beim :octicons-law-16: Prüfungsbüro nach. Dieses unterstützt sie auch im Fall, falls sie vorab das Praxismodul antreten wollen (bspw. weil sich gerade die entspr. Möglichkeit aufgetan hat), ihnen aber noch wenige(!) CPs fehlen.
