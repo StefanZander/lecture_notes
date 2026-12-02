@@ -13,7 +13,7 @@ Auf den folgenden Seiten finden Sie Informationen zu [:material-list-box: **Orga
 * :fontawesome-solid-university: [Organisation der Veranstaltung](0_organisation.md)
 * :material-calendar-month: [Semesterplan](01_semesterplan.md)
 * :simple-moodle: [Link zum Moodle-Kurs der Veranstaltung](https://lernen.h-da.de/course/view.php?id=6893)
-* :material-star-shooting: [Evaluation früherer Veranstaltungen](testimonials.md)
+* :material-star-shooting: [Testimonials](testimonials.md)
 
 
 

@@ -10,6 +10,26 @@ Die Praxisphase gliedert sich grob in 3 Phasen:
 
 ## Die Anmeldung
 
+Das Wichtigste vorneweg: Grundsätzlich können sie jederzeit – auch in der vorlesungsfreien Zeit – mit dem Praxismodul beginnen, d.h., die Anmeldung ist :fontawesome-regular-calendar-days: ganzjährig möglich.
+
+Für die Anmeldung sind **2 Fälle** zu unterschieden:
+
+Fall 1: :material-account-check: Sie haben bereits eine/n  Betreuer:in  
+: ...dann müssen sie nur das [:material-form-select: Anmeldeformular](https://www.fbi.h-da.de/fileadmin/user_upload/fachbereich-informatik/Main_Menu/Studieren/Studium/Spezifisches/B.Sc._Informatik/Praxisprojekt/2026-03_Anmeldung_03_Praxisphase.pdf) ausfüllen und an ihre/n Betreuer:in senden. Alles weitere klären sie im Anschluss bilateral mit ihm/ihr.
+
+Fall 2: :material-account-cancel: Sie haben noch *keine/n* Betreuer:in 
+: ...dann besteht der Anmeldeprozess aus 3 Schritten:
+   
+      1. Sie füllen das [:material-account-supervisor-outline:  Formular zur Anmeldung bei einem Betreuungstadem](https://www.fbi.h-da.de/fileadmin/user_upload/fachbereich-informatik/Main_Menu/Studieren/Studium/Spezifisches/B.Sc._Informatik/Praxisprojekt/Formular_AZT_Antrag_aufZuweisung_Tandem.pdf) aus und senden es an die im Formular angegebene Emailadresse (idR. ist das der BA-Studiengangskoordinator). Dieser weißt sie dem aktuellen Betreuungstandem zu. 
+      2. Eine der betreuenden Personen aus dem Tadem wird sich anschließend per Email mit ihnen in Verbindung setzen und sie über die Zuweisung informieren.
+      3. An diese Person senden sie dann aus ausgefüllte [:material-form-select: Anmeldeformular](https://www.fbi.h-da.de/fileadmin/user_upload/fachbereich-informatik/Main_Menu/Studieren/Studium/Spezifisches/B.Sc._Informatik/Praxisprojekt/2026-03_Anmeldung_03_Praxisphase.pdf) und besprechen alles weitere mit ihr.
+
+!!! warning "Belegvoraussetzungen beachten"
+    Bitte stellen sie vor der Anmeldung zur Praxisphase sicher, dass sie alle notwendigen Belegvoraussetzungen erfüllt haben. Fragen sie im Zweifel vorab beim :octicons-law-16: Prüfungsbüro nach. Dieses unterstützt sie auch im Fall, falls sie vorab das Praxismodul antreten wollen (bspw. weil sich gerade die entspr. Möglichkeit aufgetan hat), ihnen aber noch wenige(!) CPs fehlen.
+
+
+
+<!--
 Für die Anmeldung zur Praxisphasephase sind 3 Dinge notwendig:
 
 1. Die Belegung des entspr. Praxismoduls im OBS im Rahmen der Belegphase (spätere/nachträgliche Anmeldungen sind via Email beim Betreuer möglich; bitte senden Sie immer Ihre Matrikelnummer mit, da diese für die Registrierung benötigt wird.)
@@ -58,6 +78,8 @@ Für die Anmeldung zur Praxisphasephase sind 3 Dinge notwendig:
         Viele Grüße
         ...
         ```
+
+-->
 
 
 ## Die Durchführung

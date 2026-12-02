@@ -62,7 +62,27 @@
 
   /* default background color; also affects light palette */
   --md-default-bg-color: hsla(var(--md-hue),15%,18%,1);
+
+  /* Admonition colors */
+  --md-admonition-question-border-color: hsl(from var(--md-primary-fg-color) h s calc(l + 18));
+  --md-admonition-question-bg-color: hsla(0, 0%, 100%, 1);
 }
+
+.admonition.question {
+  border-color: var(--md-admonition-question-border-color) !important;
+  /* --md-admonition-fg-color: #358a5b; */
+  /* --md-admonition-bg-color: hsla(0, 0%, 100%, 1); */
+}
+
+.admonition.question > .admonition-title {
+  background-color: color-mix(in srgb, var(--md-admonition-question-border-color), black 56%) !important;
+  /* color: hsla(0, 0%, 100%, 1) !important; */
+}
+
+.admonition.question > .admonition-title:before {
+  background-color: var(--md-admonition-question-border-color) !important;
+}
+
 
 /* [data-md-color-scheme="youtube"] {
   --md-primary-fg-color:        #009c44;
